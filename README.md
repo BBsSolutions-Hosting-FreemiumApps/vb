@@ -20,14 +20,40 @@ Dit is dezelfde kaart als in [`vnul9`](https://github.com/BBsSolutions-Hosting-F
 
 Op een computer is de kaart twee keer zo breed (880 px). In de editor (tabblad Stijl) kies je:
 
-- **Liggend** (standaard): twee kolommen. De omslagfoto loopt over de hele breedte. Links staan naam, opslaan-knop, Ons werk en de social media. Rechts staan de reviewknop, openingstijden en links naar websites, met onderaan de contactknoppen, op één lijn met de social media.
+- **Liggend** (standaard): twee kolommen. De omslagfoto loopt over de hele breedte. Links staan naam, opslaan-knop, Ons werk en de social media. Rechts staan van boven naar beneden de reviewknop, de links (Offerte aanvragen en de website, de bovenste op de hoogte van de naam), de openingstijden en Handige links, met onderaan de contactknoppen, op één lijn met de social media.
 - **Breed**: alles onder elkaar in één brede kolom.
 
-Bij beide indelingen staan op een computer de knoppen in een regel onder de kaart: licht en donker links, lettergrootte in het midden en delen rechts. Een regel daaronder verschijnt na 7 seconden de QR-code om de kaart op een telefoon te openen: eerst 3 seconden groot, daarna als kleine QR-code: met de muis erover of erop klikken maakt hem weer groot.
+Bij beide indelingen staan op een computer de knoppen in een regel onder de kaart: weergave links, lettergrootte in het midden en delen rechts. Een regel daaronder verschijnt na 7 seconden de QR-code om de kaart op een telefoon te openen: eerst 3 seconden groot, daarna als kleine QR-code: met de muis erover of erop klikken maakt hem weer groot. Blijft de muis even op **Deel**, dan opent het deelvenster vanzelf.
 
-Op een computer start de kaart met iets grotere letters (A+), op een telefoon met normale letters (A); een bezoeker die zelf kiest, houdt zijn keuze. Op een telefoon en tablet staat alles onder elkaar en zitten de knoppen onderin de kaart: licht en donker links, lettergrootte in het midden (één knop die A, A+ en A++ onder elkaar openklapt) en delen rechts.
+**Weergave**: een bezoeker kiest tussen **Licht**, **Warm** (zachte crèmetinten, rustig voor de ogen) en **Donker**. Op een computer klapt de keuze met uitleg open zodra de muis over de knop gaat; op een telefoon tik je erop. De standaard staat in de config bij `theme.mode` (`"dark"`, `"light"`, `"warm"` of `"auto"`).
 
-De ronde iconen van de social media en de contactknoppen zijn even groot. Klik op het logo om het groot te zien.
+Op een computer start de kaart met iets grotere letters (A+), op een telefoon met normale letters (A); een bezoeker die zelf kiest, houdt zijn keuze. Op een telefoon en tablet staat alles onder elkaar en zitten de knoppen onderin de kaart: weergave links, lettergrootte in het midden (één knop die A, A+ en A++ onder elkaar openklapt) en delen rechts.
+
+De ronde iconen van de social media en de contactknoppen zijn even groot.
+
+## Logo en omslagfoto vergroten
+
+Een klik op het logo of de omslagfoto zet die groot in beeld, met eronder een knop: bij het logo standaard naar Instagram (met het Instagram-rondje), bij de omslag naar de website. Kiezen kan in de editor (tabblad **Profiel**) of in de config bij `profile.photo.link` en `profile.cover.link`:
+
+- `""`: geen knop;
+- `"website"`: de website uit `contact.website`;
+- een social uit de lijst, zoals `"instagram"` of `"linkedin"`: de knop krijgt dan ook de kleur en het icoon daarvan;
+- `"custom"`: een eigen adres, in te vullen bij `linkUrl`.
+
+## Tijdelijk verbergen
+
+Alles op de kaart kan tijdelijk uit, zonder dat de gegevens verdwijnen. In de editor gaat dat overal met het oogje; in de config zo:
+
+- een link, handige link, social of foto: `"active": false`;
+- de vier contactknoppen: `contact.buttons` (`"call"`, `"whatsapp"`, `"mail"`, `"route"`);
+- slogan, bio, uitleg onder de opslaan-knop, omslagfoto, Ons werk, de knop Handige links en de QR-code onder de kaart: `visible` (`"tagline"`, `"bio"`, `"saveHint"`, `"cover"`, `"gallery"`, `"moreLinks"`, `"handoff"`);
+- openingstijden, reviewknop en bedrijfsgegevens: `"show": false` in dat onderdeel.
+
+Een verborgen social staat ook niet in het contactbestand, en een verborgen Instagram geeft ook geen knop onder het vergrote logo.
+
+## Cookiemelding
+
+Na 14 seconden verschijnt één keer een korte melding: de kaart gebruikt geen tracking- of advertentiecookies, alleen de eigen keuzes (weergave en lettergrootte) worden in de browser bewaard, en het lettertype komt van Google Fonts. Na **Oké, prima** komt hij bij die bezoeker niet meer terug. Uitzetten: `options.cookieNotice` op `false`.
 
 De achtergrond achter de kaart is de standaard (inktwolken in de merkkleuren), een eigen kleur of een eigen foto, die je kunt dimmen en vervagen. Een geüploade foto komt als lange tekst in de export terecht. Wil je `index.html` klein houden, zet de foto dan als `achtergrond.jpg` in deze repo en vul in de config bij `theme.background.url` de waarde `"achtergrond.jpg"` in. Laat `base64` dan leeg. Voor de omslagfoto werkt dit hetzelfde, via `profile.cover.url`.
 
