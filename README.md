@@ -20,10 +20,10 @@ Dit is dezelfde kaart als in [`vnul9`](https://github.com/BBsSolutions-Hosting-F
 
 Op een computer is de kaart twee keer zo breed (880 px). In de editor (tabblad Stijl) kies je:
 
-- **Liggend** (standaard): twee kolommen. De omslagfoto loopt over de hele breedte. Links staan naam, opslaan-knop, Ons werk, de reviewknop en de social media. Rechts staan openingstijden en links naar websites, met onderaan de contactknoppen, op één lijn met de social media.
+- **Liggend** (standaard): twee kolommen. De omslagfoto loopt over de hele breedte. Links staan naam, opslaan-knop, Ons werk en de social media. Rechts staan de reviewknop, openingstijden en links naar websites, met onderaan de contactknoppen, op één lijn met de social media.
 - **Breed**: alles onder elkaar in één brede kolom.
 
-Bij beide indelingen staan op een computer de knoppen in een regel onder de kaart: licht en donker links, lettergrootte in het midden en delen rechts. Een regel daaronder verschijnt na 7 seconden de QR-code om de kaart op een telefoon te openen: eerst 3 seconden groot, daarna als kleine QR-code die je aanklikt om hem weer groot te zien.
+Bij beide indelingen staan op een computer de knoppen in een regel onder de kaart: licht en donker links, lettergrootte in het midden en delen rechts. Een regel daaronder verschijnt na 7 seconden de QR-code om de kaart op een telefoon te openen: eerst 3 seconden groot, daarna als kleine QR-code: met de muis erover of erop klikken maakt hem weer groot.
 
 Op een computer start de kaart met iets grotere letters (A+), op een telefoon met normale letters (A); een bezoeker die zelf kiest, houdt zijn keuze. Op een telefoon en tablet staat alles onder elkaar en zitten de knoppen onderin de kaart: licht en donker links, lettergrootte in het midden (één knop die A, A+ en A++ onder elkaar openklapt) en delen rechts.
 
@@ -59,7 +59,7 @@ De knop **Offerte aanvragen** opent een kort formulier: wat (keuzes uit `quote.p
 
 ## Reviews
 
-De reviewknop (vijf sterren, boven de social media) gaat standaard naar de vermelding van Funbedrukkingen op Google Maps. Beter is de eigen reviewlink: in Google Bedrijfsprofiel op **Vraag om reviews** tikken, de link kopiëren (zoiets als `https://g.page/r/…/review`) en die bij `reviews.url` invullen. Dan opent meteen het venster om een review te schrijven.
+De reviewknop (vijf sterren; op een computer rechts bovenaan, op een telefoon boven de social media) gaat standaard naar de vermelding van Funbedrukkingen op Google Maps. Beter is de eigen reviewlink: in Google Bedrijfsprofiel op **Vraag om reviews** tikken, de link kopiëren (zoiets als `https://g.page/r/…/review`) en die bij `reviews.url` invullen. Dan opent meteen het venster om een review te schrijven.
 
 ## Openingstijden, feestdagen en vakanties
 
