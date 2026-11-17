@@ -23,7 +23,11 @@ Op een computer is de kaart twee keer zo breed (880 px). In de editor (tabblad S
 - **Liggend** (standaard): twee kolommen. De omslagfoto loopt over de hele breedte. Links staan naam, opslaan-knop, een QR-code om de kaart op een telefoon te openen en de social media. Rechts staan openingstijden en links naar websites, met onderaan de contactknoppen, op één lijn met de social media.
 - **Breed**: alles onder elkaar in één brede kolom.
 
-Bij beide indelingen staan op een computer de knoppen in een regel onder de kaart: licht en donker links, lettergrootte in het midden en delen rechts. Op een computer start de kaart met iets grotere letters (A+), op een telefoon met normale letters (A); een bezoeker die zelf kiest, houdt zijn keuze. Op een telefoon staat alles altijd onder elkaar en zitten die knoppen in de kaart zelf.
+Bij beide indelingen staan op een computer de knoppen in een regel onder de kaart: licht en donker links, lettergrootte in het midden en delen rechts. Een regel daaronder verschijnt na 7 seconden de QR-code om de kaart op een telefoon te openen: eerst 3 seconden groot, daarna als kleine QR-code die je aanklikt om hem weer groot te zien.
+
+Op een computer start de kaart met iets grotere letters (A+), op een telefoon met normale letters (A); een bezoeker die zelf kiest, houdt zijn keuze. Op een telefoon en tablet staat alles onder elkaar en zitten de knoppen onderin de kaart: licht en donker links, lettergrootte in het midden (één knop die A, A+ en A++ onder elkaar openklapt) en delen rechts.
+
+Klik op het logo om het groot te zien.
 
 ## Handige links
 
