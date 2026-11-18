@@ -20,8 +20,12 @@ Dit is dezelfde kaart als in [`vnul9`](https://github.com/BBsSolutions-Hosting-F
 
 Op een computer is de kaart twee keer zo breed (880 px). In de editor (tabblad Stijl) kies je:
 
-- **Liggend** (standaard): twee kolommen. De omslagfoto loopt over de hele breedte. Links staan naam, opslaan-knop, Ons werk en de social media. Rechts staan van boven naar beneden de reviewknop, de links (Offerte aanvragen en de website, de bovenste op de hoogte van de naam), de openingstijden en Handige links, met onderaan de contactknoppen, op één lijn met de social media.
-- **Breed**: alles onder elkaar in één brede kolom.
+- **Liggend** (standaard): twee kolommen. De omslagfoto loopt over de hele breedte. Links staan naam, opslaan-knop en de social media. Rechts staan van boven naar beneden de reviewknop, de links (Offerte aanvragen en de website, de bovenste op de hoogte van de naam), Handige links, de openingstijden, de bedrijfsgegevens (KvK), Ons werk en onderaan de contactknoppen, op één lijn met de social media.
+- **Breed**: alles onder elkaar in één brede kolom: opslaan, contactknoppen, links, Handige links, openingstijden, KvK, Ons werk, social media en als laatste de reviewknop.
+
+Op een telefoon staat alles onder elkaar: opslaan, contactknoppen, reviewknop, links, Handige links, openingstijden, KvK, Ons werk en de social media.
+
+De iconen van de links, Handige links en de websites daarin staan in één kolom helemaal links. Op een telefoon en tablet staat de tekst direct na het icoon, op een computer in het midden van de rest van de rij. De KvK-gegevens staan in het midden.
 
 Bij beide indelingen staan op een computer de knoppen in een regel onder de kaart: weergave links, lettergrootte in het midden en delen rechts. Een regel daaronder verschijnt na 7 seconden de QR-code om de kaart op een telefoon te openen: eerst 3 seconden groot, daarna als kleine QR-code: met de muis erover of erop klikken maakt hem weer groot. Blijft de muis even op **Deel**, dan opent het deelvenster vanzelf.
 
@@ -61,7 +65,7 @@ Bij `link` kies je wat een klik doet: `""` (niets), `"quote"` (het offerteformul
 Alles op de kaart kan tijdelijk uit, zonder dat de gegevens verdwijnen. In de editor gaat dat overal met het oogje; in de config zo:
 
 - een link, handige link, social of foto: `"active": false`;
-- de vier contactknoppen: `contact.buttons` (`"call"`, `"whatsapp"`, `"mail"`, `"route"`);
+- de vier contactknoppen: `contact.buttons` (`"call"`, `"whatsapp"`, `"mail"`, `"route"`). De volgorde staat in `contact.order`, bijvoorbeeld `["whatsapp", "call", "route", "mail"]`; in de editor (tabblad Contact) sleep je ze, net als de social media;
 - slogan, bio, uitleg onder de opslaan-knop, omslagfoto, Ons werk, de knop Handige links en de QR-code onder de kaart: `visible` (`"tagline"`, `"bio"`, `"saveHint"`, `"cover"`, `"gallery"`, `"moreLinks"`, `"handoff"`);
 - openingstijden, reviewknop en bedrijfsgegevens: `"show": false` in dat onderdeel.
 
@@ -101,7 +105,7 @@ Een bezoeker kan er een logo of ontwerp bij kiezen. Een website kan zelf geen bi
 
 ## Reviews
 
-De reviewknop (vijf sterren; op een computer rechts bovenaan, op een telefoon boven de social media) gaat standaard naar de vermelding van Funbedrukkingen op Google Maps. Beter is de eigen reviewlink: in Google Bedrijfsprofiel op **Vraag om reviews** tikken, de link kopiëren (zoiets als `https://g.page/r/…/review`) en die bij `reviews.url` invullen. Dan opent meteen het venster om een review te schrijven.
+De reviewknop (vijf sterren; liggend rechts bovenaan, breed onder de social media, op een telefoon direct onder de contactknoppen) gaat standaard naar de vermelding van Funbedrukkingen op Google Maps. Beter is de eigen reviewlink: in Google Bedrijfsprofiel op **Vraag om reviews** tikken, de link kopiëren (zoiets als `https://g.page/r/…/review`) en die bij `reviews.url` invullen. Dan opent meteen het venster om een review te schrijven.
 
 ## Openingstijden, feestdagen en vakanties
 
