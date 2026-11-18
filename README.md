@@ -25,7 +25,9 @@ Op een computer is de kaart twee keer zo breed (880 px). In de editor (tabblad S
 
 Op een telefoon staat alles onder elkaar: opslaan, contactknoppen, reviewknop, links, Handige links, openingstijden, KvK, Ons werk en de social media.
 
-De iconen van de links, Handige links en de websites daarin staan recht onder elkaar in één kolom. Op een telefoon en tablet staat die kolom links, met de tekst direct na het icoon. Op een computer schuift de kolom naar rechts, zo ver dat links van het icoon evenveel ruimte is als rechts na de langste tekst; alle tekst staat dan in het midden. De KvK-gegevens staan in het midden.
+De iconen van de links, Handige links en de websites daarin staan recht onder elkaar in één kolom. Op een telefoon en tablet staat die kolom links, met de tekst direct na het icoon. Op een computer schuift de kolom naar rechts, zo ver dat links van het icoon evenveel ruimte is als rechts na de langste tekst; alle tekst staat dan in het midden. De KvK-gegevens staan in het midden. Titels en beschrijvingen van de knoppen staan op telefoon en computer in het midden.
+
+**Nieuwe regel.** In de editor geeft Enter een nieuwe regel in de slogan en in de titels en ondertitels van links en Handige links; op de kaart staat de tekst dan ook op meerdere regels. In de config is dat `\n`, bijvoorbeeld `"tagline": "Opvallen met bedrukking\nen gadgets"`.
 
 Bij beide indelingen staan op een computer de knoppen in een regel onder de kaart: weergave links, lettergrootte in het midden en delen rechts. Een regel daaronder verschijnt na 7 seconden de QR-code om de kaart op een telefoon te openen: eerst 3 seconden groot, daarna als kleine QR-code: met de muis erover of erop klikken maakt hem weer groot. Blijft de muis even op **Deel**, dan opent het deelvenster vanzelf.
 
@@ -115,7 +117,7 @@ De reviewknop (vijf sterren; liggend links direct onder de opslaan-knop, breed o
 
 ## QR-code en op beginscherm
 
-In het deelvenster (knop **Deel**) staat de QR-code met het logo in het midden, rond zoals de profielfoto; met **Logo in het midden** zet je het uit. Met logo gebruikt de code de hoogste foutcorrectie, zodat hij ook met een kras of vlek nog scant. Downloaden kan als afbeelding (PNG, 2048 px), als vector (SVG, voor drukwerk), als A4 om te printen en als **stickervel**: twaalf stickers van 6 × 6 cm met snijlijnen. De PDF's hebben de code als vector; print ze op ware grootte (100 %). Met de knop **Op beginscherm** zet een bezoeker de kaart als app op de telefoon (Android en computer via het installatievenster, iPhone met uitleg). Daarvoor zijn `manifest.webmanifest` en de iconen nodig.
+Op een computer staat onder de kaart een kleine QR-code; een klik erop laat hem groot in het midden van het scherm verschijnen (met het logo), en bij sluiten schuift hij terug naar het knopje. In het deelvenster (knop **Deel**) staat de QR-code met het logo in het midden, rond zoals de profielfoto; met **Logo in het midden** zet je het uit. Met logo gebruikt de code de hoogste foutcorrectie, zodat hij ook met een kras of vlek nog scant. Downloaden kan als afbeelding (PNG, 2048 px), als vector (SVG, voor drukwerk), als A4 om te printen en als **stickervel**: twaalf stickers van 6 × 6 cm met snijlijnen. De PDF's hebben de code als vector; print ze op ware grootte (100 %). Met de knop **Beginscherm** zet een bezoeker de kaart als app op de telefoon (Android en computer via het installatievenster, iPhone met uitleg). Daarvoor zijn `manifest.webmanifest` en de iconen nodig.
 
 ## Statistiek (zonder cookies)
 
