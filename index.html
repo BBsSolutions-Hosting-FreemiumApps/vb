@@ -509,6 +509,7 @@ button.avatar { padding: 0; border: 0; cursor: zoom-in; }
     text-align: center;   /* ook netjes als de regel met grotere letters over twee regels loopt */
     text-wrap: balance;
 }
+.hero__tagline > span { white-space: pre-line; }   /* Enter in de editor = nieuwe regel */
 .hero__tagline .ico { font-size: 1.125em; color: rgb(var(--p-ink)); }
 .hero__bio {
     max-width: 36ch;
@@ -1786,9 +1787,7 @@ html[data-text="2"] .quick { grid-template-columns: 1fr 1fr; }   /* het label bl
 html:not([data-card-style="bento"]) :is(.link, .more__head) { position: relative; justify-content: flex-start; padding-right: 44px; }
 html:not([data-card-style="bento"]) :is(.link__text, .more__text) { flex: 1; text-align: left; }
 html:not([data-card-style="bento"]) :is(.link__go, .more__caret) { position: absolute; top: 50%; right: 16px; margin-top: -.5em; }
-@media (hover: hover) and (pointer: fine) {
-    html:not([data-card-style="bento"]) :is(.link__text, .more__text) { text-align: center; }
-}
+html:not([data-card-style="bento"]) :is(.link__text, .more__text) { text-align: center; }   /* overal in het midden, ook op de telefoon */
 /* Computer (ronde 16): de iconen staan in één kolom, zo ver naar rechts dat links van het icoon evenveel
    ruimte is als rechts na de langste tekst. Alle tekst staat in het midden van één gezamenlijke kolom.
    De maten (inspringen en tekstbreedte) rekent Align.rows uit; rows-measure is alleen even voor het meten. */
