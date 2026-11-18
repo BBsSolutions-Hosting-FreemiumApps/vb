@@ -31,6 +31,8 @@ Op een computer start de kaart met iets grotere letters (A+), op een telefoon me
 
 De ronde iconen van de social media en de contactknoppen zijn even groot.
 
+De achtergrond achter de kaart is de standaard (inktwolken in de merkkleuren), een eigen kleur of een eigen foto, die je kunt dimmen en vervagen. Een geüploade foto komt als lange tekst in de export terecht. Wil je `index.html` klein houden, zet de foto dan als `achtergrond.jpg` in deze repo en vul in de config bij `theme.background.url` de waarde `"achtergrond.jpg"` in. Laat `base64` dan leeg. Voor de omslagfoto werkt dit hetzelfde, via `profile.cover.url`.
+
 ## Logo en omslagfoto vergroten
 
 Een klik op het logo of de omslagfoto zet die groot in beeld, met eronder een knop: bij het logo standaard naar Instagram (met het Instagram-rondje), bij de omslag naar de website. Kiezen kan in de editor (tabblad **Profiel**) of in de config bij `profile.photo.link` en `profile.cover.link`:
@@ -39,6 +41,20 @@ Een klik op het logo of de omslagfoto zet die groot in beeld, met eronder een kn
 - `"website"`: de website uit `contact.website`;
 - een social uit de lijst, zoals `"instagram"` of `"linkedin"`: de knop krijgt dan ook de kleur en het icoon daarvan;
 - `"custom"`: een eigen adres, in te vullen bij `linkUrl`.
+
+**Uitsnede van de omslag.** Op een telefoon en een computer wordt de omslag anders bijgesneden. Klik in de editor (Profiel, Omslagafbeelding) op het belangrijkste deel van de foto, of gebruik de schuifjes; dat deel blijft dan overal in beeld. In de config: `profile.cover.focusX` en `profile.cover.focusY` (0 tot 100 procent, standaard 50). Voor een eigen omslag werkt een brede foto het best (bijvoorbeeld 1600 × 500 px), als `omslag.jpg` in deze repo met `profile.cover.url` op `"omslag.jpg"`.
+
+## Aankondiging
+
+Een geel label dat over de bovenrand van de kaart hangt, voor een actie, een vakantie of nieuws. Het staat er alleen tussen de begin- en einddatum en verdwijnt daarna vanzelf, dus je kunt er ook alvast een plannen. Staan er meer klaar, dan toont de kaart de eerste die op dat moment geldt. In de editor: tabblad **Aankondiging**, met per regel een status (nu op de kaart, gepland, afgelopen). In de config:
+
+```js
+"announcements": [
+    { "text": "Vakantie: 21 juli t/m 3 augustus gesloten", "from": "2027-07-07", "to": "2027-08-03", "link": "" }
+]
+```
+
+Bij `link` kies je wat een klik doet: `""` (niets), `"quote"` (het offerteformulier), `"website"` of `"custom"` met een `linkUrl`. Met `"active": false` staat hij tijdelijk uit. Zet een vakantie ook bij de openingstijden (`hours.exceptions`), dan staat de kaart die dagen op gesloten.
 
 ## Tijdelijk verbergen
 
@@ -54,8 +70,6 @@ Een verborgen social staat ook niet in het contactbestand, en een verborgen Inst
 ## Cookiemelding
 
 Na 14 seconden verschijnt één keer een korte melding: de kaart gebruikt geen tracking- of advertentiecookies, alleen de eigen keuzes (weergave en lettergrootte) worden in de browser bewaard, en het lettertype komt van Google Fonts. Na **Oké, prima** komt hij bij die bezoeker niet meer terug. Uitzetten: `options.cookieNotice` op `false`.
-
-De achtergrond achter de kaart is de standaard (inktwolken in de merkkleuren), een eigen kleur of een eigen foto, die je kunt dimmen en vervagen. Een geüploade foto komt als lange tekst in de export terecht. Wil je `index.html` klein houden, zet de foto dan als `achtergrond.jpg` in deze repo en vul in de config bij `theme.background.url` de waarde `"achtergrond.jpg"` in. Laat `base64` dan leeg. Voor de omslagfoto werkt dit hetzelfde, via `profile.cover.url`.
 
 ## Handige links
 
@@ -83,6 +97,8 @@ Bestanden houden `index.html` klein; geüploade foto's komen als lange tekst in 
 
 De knop **Offerte aanvragen** opent een kort formulier: wat (keuzes uit `quote.products`), hoeveel, wanneer nodig, toelichting en naam. De aanvraag staat daarna kant-en-klaar in WhatsApp of in de mail; de bezoeker hoeft alleen nog op versturen te tikken. Onderaan blijft de link naar het formulier op de website staan. Een link doet dit als hij `"quote": true` heeft.
 
+Een bezoeker kan er een logo of ontwerp bij kiezen. Een website kan zelf geen bijlage in WhatsApp of een mail zetten, dus dat gaat in twee stappen: eerst de aanvraag (die het bestand noemt), daarna het bestand. Op een telefoon gaat het met één tik via het deelmenu naar hetzelfde WhatsApp-gesprek, dat dan bovenaan staat. Anders legt de kaart uit hoe het moet: met de paperclip in WhatsApp, of als bijlage bij de mail die openstaat. Bij bestanden groter dan 16 MB wijst de kaart op WeTransfer. Het bestand gaat niet via een server; het blijft in de browser van de bezoeker.
+
 ## Reviews
 
 De reviewknop (vijf sterren; op een computer rechts bovenaan, op een telefoon boven de social media) gaat standaard naar de vermelding van Funbedrukkingen op Google Maps. Beter is de eigen reviewlink: in Google Bedrijfsprofiel op **Vraag om reviews** tikken, de link kopiëren (zoiets als `https://g.page/r/…/review`) en die bij `reviews.url` invullen. Dan opent meteen het venster om een review te schrijven.
@@ -95,7 +111,17 @@ De reviewknop (vijf sterren; op een computer rechts bovenaan, op een telefoon bo
 
 ## QR-code en op beginscherm
 
-In het deelvenster (knop **Deel**) kun je de QR-code downloaden als afbeelding (PNG, 2048 px), als vector (SVG, voor drukwerk) of als A4 om te printen (PDF, de code als vector). Met de knop **Op beginscherm** zet een bezoeker de kaart als app op de telefoon (Android en computer via het installatievenster, iPhone met uitleg). Daarvoor zijn `manifest.webmanifest` en de iconen nodig.
+In het deelvenster (knop **Deel**) staat de QR-code met het logo in het midden, rond zoals de profielfoto; met **Logo in het midden** zet je het uit. Met logo gebruikt de code de hoogste foutcorrectie, zodat hij ook met een kras of vlek nog scant. Downloaden kan als afbeelding (PNG, 2048 px), als vector (SVG, voor drukwerk), als A4 om te printen en als **stickervel**: twaalf stickers van 6 × 6 cm met snijlijnen. De PDF's hebben de code als vector; print ze op ware grootte (100 %). Met de knop **Op beginscherm** zet een bezoeker de kaart als app op de telefoon (Android en computer via het installatievenster, iPhone met uitleg). Daarvoor zijn `manifest.webmanifest` en de iconen nodig.
+
+## Statistiek (zonder cookies)
+
+De kaart kan anoniem tellen hoe vaak hij bekeken wordt en waarop mensen tikken: WhatsApp, bellen, mail, route, offerte, social media, de website, delen en QR-downloads. Zonder cookies. Standaard staat dit uit. Aanzetten:
+
+1. Maak een gratis account op [goatcounter.com](https://www.goatcounter.com/) (gratis voor kleine bedrijven) en kies een code, bijvoorbeeld `funbedrukkingen`.
+2. Vul in de editor bij **Overig, Statistiek** GoatCounter en die code in, of zet in de config `"stats": { "provider": "goatcounter", "site": "funbedrukkingen" }`.
+3. De cijfers staan dan op `funbedrukkingen.goatcounter.com`.
+
+Umami Cloud (gratis tot 100.000 per maand) kan ook: `"provider": "umami"` met de website-ID. Tijdens het bewerken en bij bezoekers die ‘niet volgen’ (Do Not Track) aan hebben, telt de kaart niet. Staat de statistiek aan, dan zegt de cookiemelding er eerlijk bij dat er anoniem geteld wordt.
 
 ## Bestanden
 
